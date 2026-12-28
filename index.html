@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cotización | Sistema Balanced · Grupo PABSA</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/7.3.2/mdb.min.css">
+  <style>
+    :root { --ink:#182230; --muted:#667085; --line:#e5eaf0; --brand:#174a72; --soft:#f4f7fa; }
+    body { background:#eef2f6; color:var(--ink); font-family:Arial, sans-serif; }
+    .sheet { max-width:1100px; margin:32px auto; background:#fff; box-shadow:0 8px 30px rgba(16,24,40,.08); }
+    .hero { background:linear-gradient(120deg,#123b5c,#21658b); color:#fff; padding:42px 46px; }
+    .hero .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.75rem; opacity:.8; }
+    .hero h1 { font-size:2.15rem; font-weight:700; margin:12px 0 8px; }
+    .hero p { max-width:720px; opacity:.9; margin:0; }
+    .content { padding:36px 46px 44px; }
+    .section-title { font-size:1.08rem; font-weight:700; border-bottom:1px solid var(--line); padding-bottom:10px; margin:30px 0 18px; }
+    .meta, .metric, .note { background:var(--soft); border:1px solid var(--line); border-radius:10px; padding:16px; }
+    .meta small, .metric small { display:block; color:var(--muted); margin-bottom:5px; }
+    .metric strong { font-size:1.25rem; }
+    .amount { font-size:2rem; font-weight:800; letter-spacing:-.03em; }
+    .table thead th { background:#f4f7fa; color:#344054; font-size:.78rem; text-transform:uppercase; letter-spacing:.04em; }
+    .table td, .table th { vertical-align:middle; }
+    .table tfoot td { font-weight:700; background:#f8fafc; }
+    .pill { display:inline-block; border-radius:20px; padding:5px 10px; background:#e8f1f8; color:#174a72; font-size:.75rem; font-weight:700; }
+    .muted { color:var(--muted); }
+    .total-box { background:#f1f6fa; border:1px solid #d6e4ef; border-radius:12px; padding:22px; }
+    .signature { border-top:1px solid #98a2b3; padding-top:10px; margin-top:54px; text-align:center; color:#475467; }
+    .footer { background:#f8fafc; border-top:1px solid var(--line); padding:18px 46px; color:var(--muted); font-size:.82rem; }
+    .actions { display:flex; gap:10px; justify-content:flex-end; margin:20px auto; max-width:1100px; }
+    @media print {
+      body { background:#fff; }
+      .sheet { margin:0; max-width:none; box-shadow:none; }
+      .actions { display:none !important; }
+      .hero { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+      .content { padding:26px 34px; }
+      .footer { padding:14px 34px; }
+      a { color:inherit; text-decoration:none; }
+      @page { size:A4; margin:12mm; }
+    }
+    @media (max-width:700px) {
+      .hero, .content, .footer { padding-left:22px; padding-right:22px; }
+      .hero h1 { font-size:1.7rem; }
+      .amount { font-size:1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="actions">
+    <button class="btn btn-outline-primary" onclick="window.print()">Imprimir / Guardar PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="hero">
+      <h1>Desarrollo del sistema Balanced</h1>
+      <p>Valorización de implementación del alcance funcional documentado para Grupo PABSA, tomando como línea base la especificación As-Is del sistema.</p>
+    </header>
+
+    <section class="content">
+
+
+
+      <h2 class="section-title">Alcance incluido y distribución económica</h2>
+      <p class="muted">Distribución referencial del precio global por dominios funcionales. Los importes representan el peso relativo de cada conjunto de capacidades dentro del alcance cotizado.</p>
+      <div class="table-responsive">
+        <table class="table table-bordered table-hover">
+          <thead><tr><th style="width:5%">No.</th><th>Dominio / módulo</th><th>Alcance considerado</th><th class="text-end">Importe (MXN)</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td><strong>Acceso, sesión y perfiles</strong></td><td>Autenticación de administrador, usuario interno y cliente; perfiles, permisos y navegación.</td><td class="text-end">$35,000</td></tr>
+            <tr><td>02</td><td><strong>Administración y configuración</strong></td><td>Usuarios, departamentos, clientes, parámetros, logs y notificaciones.</td><td class="text-end">$45,000</td></tr>
+            <tr><td>03</td><td><strong>Indicadores y KPI</strong></td><td>Constructor dinámico, campos calculados, captura mensual, adjuntos, información foránea, análisis y comparativos.</td><td class="text-end">$125,000</td></tr>
+            <tr><td>04</td><td><strong>Encuestas y satisfacción</strong></td><td>Administración de encuestas y preguntas, contestación de clientes y usuarios, consulta de respuestas.</td><td class="text-end">$35,000</td></tr>
+            <tr><td>05</td><td><strong>Cumplimiento normativo</strong></td><td>Normas, apartados, actividades, evidencias y consulta de cumplimiento.</td><td class="text-end">$35,000</td></tr>
+            <tr><td>06</td><td><strong>Proveedores y categorías</strong></td><td>Catálogos, asociación de proveedores y consulta de evaluaciones.</td><td class="text-end">$20,000</td></tr>
+            <tr><td>07</td><td><strong>Reevaluación de proveedores</strong></td><td>Formatos, criterios, opciones, ponderaciones, asignaciones, captura individual y multi-área, dictámenes, historial y exportaciones.</td><td class="text-end">$105,000</td></tr>
+            <tr><td>08</td><td><strong>Perspectivas y objetivos</strong></td><td>Configuración estratégica, asociación de indicadores, encuestas y normas, ponderaciones.</td><td class="text-end">$25,000</td></tr>
+            <tr><td>09</td><td><strong>Evaluaciones ponderadas</strong></td><td>Evaluaciones, elementos, ponderaciones, cálculo por periodo, semaforización y gráficas mensuales.</td><td class="text-end">$45,000</td></tr>
+            <tr><td>10</td><td><strong>Quejas y seguimiento</strong></td><td>Registro de reclamaciones, consulta del cliente, atención administrativa, mensajes y evidencias.</td><td class="text-end">$25,000</td></tr>
+            <tr><td>11</td><td><strong>Publicaciones y notificaciones</strong></td><td>Feed, archivos, reacciones, avisos internos y correo según configuración.</td><td class="text-end">$25,000</td></tr>
+            <tr><td>12</td><td><strong>Recordatorios y orden del día</strong></td><td>Gestión de recordatorios y agenda administrativa mensual.</td><td class="text-end">$10,000</td></tr>
+            <tr><td>13</td><td><strong>Auditoría y trazabilidad</strong></td><td>Eventos, sesiones, navegadores/dispositivos, interacciones, consultas, digest y purga.</td><td class="text-end">$45,000</td></tr>
+            <tr><td>14</td><td><strong>Reportes y servicios transversales</strong></td><td>Exportaciones PDF/Excel, filtros, paneles, validaciones, integración de servicios configurados y criterios no funcionales transversales.</td><td class="text-end">$75,000</td></tr>
+          </tbody>
+          <tfoot><tr><td colspan="3" class="text-end">Subtotal de desarrollo</td><td class="text-end">$650,000</td></tr></tfoot>
+        </table>
+      </div>
+
+      <h2 class="section-title">Consideraciones técnicas y de calidad</h2>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="note h-100">
+            <strong>Arquitectura y tecnologías de referencia</strong>
+            <ul class="mb-0 mt-2">
+              <li>Aplicación web con Laravel y PHP.</li>
+              <li>Persistencia relacional mediante MariaDB.</li>
+              <li>Interfaz web adaptable a navegadores modernos.</li>
+              <li>Gestión de documentos y exportaciones PDF/Excel.</li>
+              <li>Servicios de correo e IA cuando estén configurados.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="note h-100">
+            <strong>Requerimientos transversales</strong>
+            <ul class="mb-0 mt-2">
+              <li>Autenticación y autorización por perfil y módulo.</li>
+              <li>Validación de integridad de datos y cálculos.</li>
+              <li>Registro de actividad y trazabilidad.</li>
+              <li>Privacidad de información y control de acceso.</li>
+              <li>Mantenibilidad, compatibilidad e imprimibilidad.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h2 class="section-title">Resumen económico</h2>
+      <div class="row justify-content-end">
+        <div class="col-lg-6">
+          <div class="total-box">
+            <div class="d-flex justify-content-between mb-2"><span>Desarrollo / implementación</span><strong>$650,000.00</strong></div>
+            <hr>
+            <div class="d-flex justify-content-between align-items-end"><strong>Inversión total cotizada</strong><span class="amount">$650,000.00</span></div>
+            <div class="text-end muted">Seiscientos cincuenta mil pesos 00/100 M.N.</div>
+          </div>
+        </div>
+      </div>
+
+
+    </section>
+
+
+  </main>
+</body>
+</html>
